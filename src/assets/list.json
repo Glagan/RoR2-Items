@@ -166,7 +166,7 @@
 		"Gain {misc:3} {+3} {misc:gold} on {offense:taking damage} from an enemy. {misc:Scales over time}."
 	],
 	[
-		107,
+		108,
 		0,
 		"HealWhileSafe",
 		"Cautious Slug",
@@ -175,7 +175,7 @@
 		"Increases {defense:base health regeneration} by {defense:+3 hp/s} {+3 hp/s} while outside of combat."
 	],
 	[
-		108,
+		109,
 		0,
 		"missinguid_elixir",
 		"Power Elixir",
@@ -184,7 +184,7 @@
 		"Taking damage to below {debuff:25% health} {misc:consumes} this item, {defense:healing} you for {defense:75%} of {defense:maximum health}."
 	],
 	[
-		116,
+		117,
 		0,
 		"Hoof",
 		"Paul's Goat Hoof",
@@ -194,7 +194,7 @@
 		"Fail the Shrine of Chance 3 times in a row."
 	],
 	[
-		119,
+		120,
 		0,
 		"IgniteOnKill",
 		"Gasoline",
@@ -203,7 +203,7 @@
 		"Killing an enemy {offense:ignites} all enemies within {offense:12m} {+4m} for {offense:150%} base damage. Additionally, enemies {offense:burn} for {offense:150%} {+75%} base damage."
 	],
 	[
-		122,
+		123,
 		0,
 		"missinguid_chronicExpansion",
 		"Chronic Expansion",
@@ -212,7 +212,7 @@
 		"Killing an enemy increases your damage by {offense:3.5%} {+1%}, up to {misc:10} {+5}, for {misc:7s}. Dealing damage refreshes the timer."
 	],
 	[
-		159,
+		160,
 		0,
 		"Medkit",
 		"Medkit",
@@ -222,7 +222,7 @@
 		"Defeat an Elite-type monster."
 	],
 	[
-		174,
+		175,
 		0,
 		"Mushroom",
 		"Bustling Fungus",
@@ -231,7 +231,7 @@
 		"After standing still for {defense:1} second, create a zone that {defense:heals} for {defense:4.5%} {+2.25%} of your {defense:health} every second to all allies within {defense:3m} {+1.5m}."
 	],
 	[
-		176,
+		177,
 		0,
 		"NearbyDamageBonus",
 		"Focus Crystal",
@@ -240,7 +240,7 @@
 		"Increase damage to enemies within {offense:13m} by {offense:20%} {+20%}."
 	],
 	[
-		180,
+		181,
 		0,
 		"missinguid_opal",
 		"Oddly-shaped Opal",
@@ -249,7 +249,7 @@
 		"{defense:Increase armor} by {defense:100} {+100} while out of danger."
 	],
 	[
-		203,
+		204,
 		0,
 		"PersonalShield",
 		"Personal Shield Generator",
@@ -258,7 +258,7 @@
 		"Gain a {defense:shield} equal to {defense:8%} {+8%} of your maximum health. Recharges outside of danger."
 	],
 	[
-		230,
+		231,
 		0,
 		"missinguid_itemScrapWhite",
 		"Item Scrap, White",
@@ -267,7 +267,7 @@
 		"Does nothing. Prioritized when used with 3D Printers."
 	],
 	[
-		233,
+		234,
 		0,
 		"SecondarySkillMagazine",
 		"Backup Magazine",
@@ -277,7 +277,7 @@
 		"Fully charge a Teleporter without getting hit."
 	],
 	[
-		247,
+		248,
 		0,
 		"missinguid_antlerShield",
 		"Elusive Antlers",
@@ -286,7 +286,7 @@
 		"Spawns orbs of energy nearby every {misc:10s} {-10%}, giving {misc:+12% movement speed} up to {misc:3} {+3} {misc:times} for {misc:12s}."
 	],
 	[
-		250,
+		251,
 		0,
 		"SprintBonus",
 		"Energy Drink",
@@ -295,7 +295,7 @@
 		"{misc:Sprint speed} is improved by {misc:25%} {+25%}."
 	],
 	[
-		258,
+		259,
 		0,
 		"StickyBomb",
 		"Sticky Bomb",
@@ -304,7 +304,7 @@
 		"{offense:5%} {+5%} chance on hit to attach a {offense:bomb} to an enemy, detonating for {offense:180%} TOTAL damage."
 	],
 	[
-		261,
+		262,
 		0,
 		"StunChanceOnHit",
 		"Stun Grenade",
@@ -313,7 +313,7 @@
 		"{misc:5%} {+5%} chance on hit to {misc:stun} enemies for {misc:2} seconds."
 	],
 	[
-		263,
+		264,
 		0,
 		"Syringe",
 		"Soldier's Syringe",
@@ -322,7 +322,7 @@
 		"Increases {offense:attack speed} by {offense:15%} {+15%}."
 	],
 	[
-		274,
+		275,
 		0,
 		"Tooth",
 		"Monster Tooth",
@@ -331,7 +331,7 @@
 		"Killing an enemy spawns a {defense:healing orb} that heals for {defense:8} plus an additional {defense:2%} {+2%} of {defense:maximum health}."
 	],
 	[
-		277,
+		278,
 		0,
 		"TreasureCache",
 		"Rusted Key",
@@ -341,7 +341,7 @@
 		"Defeat the Teleporter boss under 15 seconds."
 	],
 	[
-		292,
+		293,
 		0,
 		"LevelBonus",
 		"Warbanner",
@@ -493,7 +493,7 @@
 		"A {misc:delivery} containing 2 items (79%/{defense:20%}/{debuff:1%}) will appear in a random location {misc:on each stage}. {Increases rarity chances of the items}."
 	],
 	[
-		106,
+		107,
 		1,
 		"HealOnCrit",
 		"Harvester's Scythe",
@@ -503,7 +503,7 @@
 		"Complete a Prismatic Trial."
 	],
 	[
-		117,
+		118,
 		1,
 		"IceRing",
 		"Runald's Band",
@@ -513,7 +513,7 @@
 		"Discover the hidden chamber in the Abandoned Aqueduct."
 	],
 	[
-		124,
+		125,
 		1,
 		"missinguid_luminousShot",
 		"Luminous Shot",
@@ -522,7 +522,7 @@
 		"Activating {misc:Secondary skill} stores up to {misc:5 charges} {+1}. Requires {misc:3 charges} for your {misc:Primary skill} to fire lightning strikes, dealing {offense:175% TOTAL damage} {+50%} each. {misc:Reduces Secondary skill cooldown by 20%}."
 	],
 	[
-		127,
+		128,
 		1,
 		"Infusion",
 		"Infusion",
@@ -532,7 +532,7 @@
 		"Defeat 3000 enemies."
 	],
 	[
-		130,
+		131,
 		1,
 		"JumpBoost",
 		"Wax Quail",
@@ -542,7 +542,7 @@
 		"Reach +300% movespeed (includes sprinting)."
 	],
 	[
-		131,
+		132,
 		1,
 		"missinguid_faraday",
 		"Faraday Spur",
@@ -551,7 +551,7 @@
 		"Moving around builds up {misc:charge}, granting up to {misc:+160% movement speed} and {misc:+200% jump height} at 100%. At 25% charge or higher, jumping triggers an {offense:explosive discharge} for {offense:400%} {+280%} {offense:damage} in a 17m-32m {+7.5m} area."
 	],
 	[
-		135,
+		136,
 		1,
 		"missinguid_knockbackFin",
 		"Breaching Fin",
@@ -560,7 +560,7 @@
 		"Grounded enemies hit with any {misc:skill} are {misc:launched} and {misc:stunned}. Enemies hit while airborne are {misc:launched} again up to {misc:2 times} {+1}. Launched enemies take increased damage by {offense:10%} from all sources per launch. Recharges after {misc:15s}."
 	],
 	[
-		145,
+		146,
 		1,
 		"missinguid_saleStar",
 		"Sale Star",
@@ -569,7 +569,7 @@
 		"Gain an extra item on the first chest opened per stage. {Each additional Sale Star increases the chance of getting more items by 5%$}."
 	],
 	[
-		166,
+		167,
 		1,
 		"Missile",
 		"AtG Missile Mk. 1",
@@ -578,7 +578,7 @@
 		"{offense:10%} chance to fire a missile that deals {offense:300%} {+300%} TOTAL damage."
 	],
 	[
-		172,
+		173,
 		1,
 		"missinguid_harpoon",
 		"Hunter's Harpoon",
@@ -587,7 +587,7 @@
 		"Killing an enemy increases {misc:movement speed} by {misc:125%}, fading over {misc:1} {+0.5} seconds."
 	],
 	[
-		204,
+		205,
 		1,
 		"Phasing",
 		"Old War Stealthkit",
@@ -596,7 +596,7 @@
 		"Falling below {debuff:25% health} causes you to gain {misc:40% movement speed} and {misc:invisibility} for {misc:5s}.\nRecharges every {misc:30 seconds} {-50%}."
 	],
 	[
-		212,
+		213,
 		1,
 		"missinguid_shuriken",
 		"Shuriken",
@@ -605,7 +605,7 @@
 		"Activating your {misc:Primary skill} also throws a {offense:shuriken} that deals {offense:400%} {+100%} base damage. You can hold up to {misc:3} {+1} {offense:shurikens} which all reload over {misc:10} seconds."
 	],
 	[
-		220,
+		221,
 		1,
 		"missinguid_orangeScrap",
 		"Regenerating Scrap",
@@ -614,7 +614,7 @@
 		"Does nothing. Prioritized when used with {defense:Uncommon} 3D Printers. At the start of each stage, it regenerates."
 	],
 	[
-		226,
+		227,
 		1,
 		"missinguid_itemScrapGreen",
 		"Item Scrap, Green",
@@ -623,7 +623,7 @@
 		"Does nothing. Prioritized when used with 3D Printers."
 	],
 	[
-		234,
+		235,
 		1,
 		"Seed",
 		"Leeching Seed",
@@ -632,7 +632,7 @@
 		"Dealing damage {defense:heals} you for {defense:1} {+1} {defense:health}."
 	],
 	[
-		237,
+		238,
 		1,
 		"missinguid_energyShield",
 		"Kinetic Dampener",
@@ -641,7 +641,7 @@
 		"Increases armor by {misc:30} {+30} while you have a shield. When shield breaks, release a stunning pulse for {offense:100% damage} plus an amount {offense:equal to 100%} {+10%} {offense:of your max shield}. Grants a shield for {defense:4% of your max health}."
 	],
 	[
-		245,
+		246,
 		1,
 		"SlowOnHit",
 		"Chronobauble",
@@ -650,7 +650,7 @@
 		"{misc:Slow} enemies on hit for {misc:-60% movement speed} for {misc:2s} {+2s}."
 	],
 	[
-		248,
+		249,
 		1,
 		"missinguid_bag",
 		"Collector's Compulsion",
@@ -659,7 +659,7 @@
 		"Picking up {offense:an item or other collectible} increases {misc:all stats} by {misc:+3%} for 20 seconds, up to {misc:3} {+2} {misc:times}. Barrels grant minor pickups."
 	],
 	[
-		249,
+		250,
 		1,
 		"SprintArmor",
 		"Rose Buckler",
@@ -668,7 +668,7 @@
 		"{defense:Increase armor} by {defense:30} {+30} while {misc:sprinting}."
 	],
 	[
-		252,
+		253,
 		1,
 		"SprintOutOfCombat",
 		"Red Whip",
@@ -677,7 +677,7 @@
 		"Leaving combat boosts your {misc:movement speed} by {misc:30%} {+30%}."
 	],
 	[
-		254,
+		255,
 		1,
 		"missinguid_squidPolyp",
 		"Squid Polyp",
@@ -687,7 +687,7 @@
 		"Activate 6 turrets in a single run."
 	],
 	[
-		259,
+		260,
 		1,
 		"missinguid_tank",
 		"Ignition Tank",
@@ -696,7 +696,7 @@
 		"Ignite effects deal {offense:+300%} {+300%} more damage over time."
 	],
 	[
-		264,
+		265,
 		1,
 		"TPHealingNova",
 		"Lepton Daisy",
@@ -705,7 +705,7 @@
 		"Release a {defense:healing nova} during the Teleporter event, {defense:healing} all nearby allies for {defense:50%} of their maximum health. Occurs {defense:1} {+1} times."
 	],
 	[
-		267,
+		268,
 		1,
 		"missinguid_unstableTramsmitter",
 		"Unstable Transmitter",
@@ -714,7 +714,7 @@
 		"Falling below {debuff:25% health} gives you a {defense:temporary barrier} and a dimensional aura that {offense:bleeds} and {misc:teleports} away enemies for {misc:8s}.\n{offense:Enemies killed} by the aura {misc:extend} the duration by {misc:1s}.\nAt the start of each stage, it regenerates."
 	],
 	[
-		271,
+		272,
 		1,
 		"Thorns",
 		"Razorwire",
@@ -723,7 +723,7 @@
 		"Getting hit causes you to explode in a burst of razors, dealing {offense:160% damage}.\nHits up to {offense:5} {+2} targets in a {offense:25m} {+10m} radius."
 	],
 	[
-		279,
+		280,
 		1,
 		"missinguid_noxiousThorn",
 		"Noxious Thorn",
@@ -732,7 +732,7 @@
 		"Gain {offense:10%} chance to {offense:bleed} an enemy. On killing an enemy, {offense:transfer 33%} of every debuff stack to {offense:1 enemy} {+1} within {misc:20m} {+5m}."
 	],
 	[
-		291,
+		292,
 		1,
 		"WarCryOnMultiKill",
 		"Berzerker's Pauldron",
@@ -892,7 +892,7 @@
 		"Killing enemies has a {offense:7%} chance to {offense:spawn a ghost} of the killed enemy with {offense:1500%} damage. Lasts {offense:30s} {+30s}."
 	],
 	[
-		105,
+		106,
 		2,
 		"HeadHunter",
 		"Wake of Vultures",
@@ -901,7 +901,7 @@
 		"Gain the {offense:power} of any killed elite monster for {offense:8s} {+5s}."
 	],
 	[
-		118,
+		119,
 		2,
 		"Icicle",
 		"Frost Relic",
@@ -910,7 +910,7 @@
 		"Killing an enemy surrounds you with an {offense:ice storm} that deals {offense:1200% damage per second} and {misc:slows} enemies by {misc:80%} for {misc:1.5s}. The storm {offense:grows with every kill}, increasing its radius by {offense:2m}. Stacks up to {offense:18m} {+12m}."
 	],
 	[
-		121,
+		122,
 		2,
 		"missinguid_rainCoat",
 		"Ben's Raincoat",
@@ -919,7 +919,7 @@
 		"Prevents {misc:1} {+1} {offense:debuff} and instead grants a {defense:temporary barrier} for {defense:10%} of {defense:maximum health}. Recharges every {misc:5} seconds."
 	],
 	[
-		123,
+		124,
 		2,
 		"IncreaseHealing",
 		"Rejuvenation Rack",
@@ -929,16 +929,16 @@
 		"Without healing, reach and complete the 3rd Teleporter event."
 	],
 	[
-		129,
+		130,
 		2,
 		"missinguid_sonorousWhispers",
 		"Sonorous Whispers",
 		"on,kill,utility,drop,item",
 		"sonorousWhispers",
-		"When a large monster is killed it will always drop an item. All elites have a {misc:4%} chance of dropping an item {+1%}."
+		"When a large monster is killed it will always drop an item. All elites have a {misc:5%} chance of dropping an item {+1%}."
 	],
 	[
-		134,
+		135,
 		2,
 		"KillEliteFrenzy",
 		"Brainstalks",
@@ -948,7 +948,7 @@
 		"Defeat an Elite boss on Monsoon difficulty."
 	],
 	[
-		138,
+		139,
 		2,
 		"LaserTurbine",
 		"Resonance Disc",
@@ -957,7 +957,7 @@
 		"Killing {offense:4} enemies in {misc:7 seconds} charges the Resonance Disc.\nThe disc launches itself toward a target for {offense:300%} base damage {+300%}, piercing all enemies it doesn't kill, and then explodes for {offense:1000%} base damage {+1000%}.\nReturns to the user, striking all enemies along the way for {offense:300%} base damage {+300%}."
 	],
 	[
-		161,
+		162,
 		2,
 		"missinguid_runicLens",
 		"Runic Lens",
@@ -966,7 +966,7 @@
 		"{offense:3%} chance on hit to call a meteor strike, dealing {offense:2000%} base damage. Every {offense:100%} attack damage dealt increases the activation chance by {offense:3%} {+3%} and damage by {offense:150%} {+50%}."
 	],
 	[
-		171,
+		172,
 		2,
 		"missinguid_hugeMissile",
 		"Pocket I.C.B.M.",
@@ -975,7 +975,7 @@
 		"All missile items and equipment fire an additional {offense:2} {offense:missiles}. Increase missile damage by {offense:0%} {+50%}."
 	],
 	[
-		177,
+		178,
 		2,
 		"NovaOnHeal",
 		"N'kuhana's Opinion",
@@ -985,7 +985,7 @@
 		"Find the Altar to N'kuhana."
 	],
 	[
-		202,
+		203,
 		2,
 		"missinguid_scorpion",
 		"Symbiotic Scorpion",
@@ -994,7 +994,7 @@
 		"{offense:100%} chance on hit to reduce {offense:armor} by {offense:2} {+2} {offense:permanently}."
 	],
 	[
-		206,
+		207,
 		2,
 		"missinguid_interstellarDeskPlant",
 		"Interstellar Desk Plant",
@@ -1003,7 +1003,7 @@
 		"On kill, plant a {defense:healing} fruit seed that grows into a plant after {misc:5} seconds. \n\nThe plant {defense:heals} for {defense:10%} of {defense:maximum health} every second to all allies within {defense:5m} {+5m}. Lasts {misc:10} seconds."
 	],
 	[
-		215,
+		216,
 		2,
 		"missinguid_bottle",
 		"Bottled Chaos",
@@ -1012,7 +1012,7 @@
 		"Trigger a {offense:random equipment} effect {offense:1} {+1} time(s)."
 	],
 	[
-		228,
+		229,
 		2,
 		"missinguid_itemScrapRed",
 		"Item Scrap, Red",
@@ -1021,7 +1021,7 @@
 		"Does nothing. Prioritized when used with 3D Printers."
 	],
 	[
-		236,
+		237,
 		2,
 		"missinguid_switch",
 		"Networked Suffering",
@@ -1030,7 +1030,7 @@
 		"Infect up to {misc:4} {+2} enemies with a computer virus that duplicates {offense:45% of all damage taken} and sends it to a global damage pool. Every 3 seconds, ALL infected enemies suffer {offense:100% pooled damage}."
 	],
 	[
-		241,
+		242,
 		2,
 		"ShockNearby",
 		"Unstable Tesla Coil",
@@ -1040,7 +1040,7 @@
 		"Deal 5000 damage in one shot."
 	],
 	[
-		260,
+		261,
 		2,
 		"missinguid_electricBoomerang",
 		"Electric Boomerang",
@@ -1049,7 +1049,7 @@
 		"{offense:15%} chance on hit to fire an electric boomerang that slices through enemies dealing {offense:120% base damage} and deals an additional {offense:120%} {+120%} {offense:base damage per second} and {offense:stuns} all enemies hit.\nCan {offense:strike} enemies on the way back."
 	],
 	[
-		265,
+		266,
 		2,
 		"Talisman",
 		"Soulbound Catalyst",
@@ -1059,7 +1059,7 @@
 		"Discover and activate 8 unique Newt Altars."
 	],
 	[
-		283,
+		284,
 		2,
 		"UtilitySkillMagazine",
 		"Hardlight Afterburner",
@@ -1107,7 +1107,7 @@
 		"{offense:10%} chance on hit to call forth {offense:3 magma balls} from an enemy, dealing {offense:300%} {+300%} damage and {offense:igniting} all enemies."
 	],
 	[
-		137,
+		138,
 		3,
 		"Knurl",
 		"Titanic Knurl",
@@ -1116,7 +1116,7 @@
 		"{defense:Increase maximum health} by {defense:40} {+40} and {defense:base health regeneration} by {defense:+1.6 hp/s} {+1.6 hp/s}."
 	],
 	[
-		141,
+		142,
 		3,
 		"missinguid_chargedPerforator",
 		"Charged Perforator",
@@ -1125,7 +1125,7 @@
 		"{offense:10%} chance on hit to call down a lightning strike, dealing {offense:500%} {+500%} damage."
 	],
 	[
-		156,
+		157,
 		3,
 		"missinguid_cerebellum",
 		"Encrypted Cerebellum",
@@ -1134,7 +1134,7 @@
 		"Contains encrypted remnants of the Collective network. Needs to be decrypted before it can be returned."
 	],
 	[
-		157,
+		158,
 		3,
 		"missinguid_exposedCerebellum",
 		"Exposed Cerebellum",
@@ -1143,7 +1143,7 @@
 		"A swarming data nexus representing the Collective network. Can be given to a powerful entity."
 	],
 	[
-		165,
+		166,
 		3,
 		"missinguid_defenseNucleus",
 		"Defense Nucleus",
@@ -1152,7 +1152,7 @@
 		"Killing elite monsters spawns an {offense:Alpha Construct} with bonus {offense:300%} damage and {defense:300% health}. Limited to {misc:4} {+4}."
 	],
 	[
-		178,
+		179,
 		3,
 		"NovaOnLowHealth",
 		"Genesis Loop",
@@ -1161,7 +1161,7 @@
 		"Falling below {debuff:25% health} causes you to explode, dealing {offense:6000% base damage}. Recharges every {misc:30 seconds} {-50%}."
 	],
 	[
-		198,
+		199,
 		3,
 		"missinguid_planula",
 		"Planula",
@@ -1170,7 +1170,7 @@
 		"Heal from {offense:incoming damage} for {defense:15} {+15}."
 	],
 	[
-		200,
+		201,
 		3,
 		"Pearl",
 		"Pearl",
@@ -1179,7 +1179,7 @@
 		"Increases {defense:maximum health} by {defense:10%} {+10%}."
 	],
 	[
-		209,
+		210,
 		3,
 		"missinguid_matrix",
 		"Prison Matrix",
@@ -1188,7 +1188,7 @@
 		"Gain {misc:+50% armor}. Can be placed in a Matrix Terminal."
 	],
 	[
-		211,
+		212,
 		3,
 		"missinguid_pyramid",
 		"Sentry Key",
@@ -1197,7 +1197,7 @@
 		"Gain {misc:+15% move speed}. Can be placed in a Sentry Terminal or used for decryption."
 	],
 	[
-		224,
+		225,
 		3,
 		"missinguid_empathyCores",
 		"Empathy Cores",
@@ -1206,7 +1206,7 @@
 		"Every 30 seconds, {misc:summon two Solus Probes} that gain {offense:+100%} {+100%} damage per {misc:ally on your team}."
 	],
 	[
-		232,
+		233,
 		3,
 		"missinguid_itemScrapYellow",
 		"Item Scrap, Yellow",
@@ -1215,7 +1215,7 @@
 		"Does nothing. Prioritized when used with 3D Printers."
 	],
 	[
-		239,
+		240,
 		3,
 		"ShinyPearl",
 		"Irradiant Pearl",
@@ -1224,7 +1224,7 @@
 		"Increases {misc:ALL stats} by {misc:10%} {+10%}."
 	],
 	[
-		240,
+		241,
 		3,
 		"missinguid_conductor",
 		"Faulty Conductor",
@@ -1233,7 +1233,7 @@
 		"Every {misc:15} {-20%} {misc:seconds}, release a wave of electricity that {defense:energizes} nearby allies for {misc:7} seconds.\nEnergized allies gain {offense:+30% attack and movement speed}, and ALWAYS land {offense:critical strikes} with {misc:electric} items and attacks."
 	],
 	[
-		242,
+		243,
 		3,
 		"missinguid_miredUrn",
 		"Mired Urn",
@@ -1242,7 +1242,7 @@
 		"While in combat, the nearest 1 {+1} enemies to you within {offense:13m} will be 'tethered' to you, dealing {offense:100%} damage per second, applying {offense:tar}, and {defense:healing} you for {defense:100%} of the damage dealt."
 	],
 	[
-		253,
+		254,
 		3,
 		"SprintWisp",
 		"Little Disciple",
@@ -1251,7 +1251,7 @@
 		"Fire a {offense:tracking wisp} for {offense:300%} {+300%} {offense:damage}.\nFires every {misc:1.6} seconds while sprinting. Fire rate increases with {misc:movement speed}."
 	],
 	[
-		272,
+		273,
 		3,
 		"TitanGoldDuringTP",
 		"Halcyon Seed",
@@ -1317,7 +1317,7 @@
 		"Your attacks have a {offense:0.5%} {+0.5%} chance to {offense:instantly kill} a {offense:non-Boss enemy}.\n{corrupt:Corrupts all Lens-Maker's Glasses}."
 	],
 	[
-		175,
+		176,
 		4,
 		"missinguid_weirdShroom",
 		"Weeping Fungus",
@@ -1326,7 +1326,7 @@
 		"{defense:Heals} for {defense:2%} {+2%} of your {defense:health} every second {misc:while sprinting}.\n{corrupt:Corrupts all Bustling Fungi}."
 	],
 	[
-		278,
+		279,
 		4,
 		"missinguid_corruptedKey",
 		"Encrusted Key",
@@ -1371,7 +1371,7 @@
 		"Upon hitting an enemy at or above {offense:100% health}, {offense:detonate} them in a {offense:12m} {+2.4m} radius burst for {offense:260%} {+156%} base damage.\n{corrupt:Corrupts all Will-o'-the-wisps}."
 	],
 	[
-		167,
+		168,
 		4,
 		"missinguid_shrimp",
 		"Plasma Shrimp",
@@ -1380,7 +1380,7 @@
 		"Gain a {defense:shield} equal to {defense:10%} of your maximum health. While you have a {defense:shield}, hitting an enemy fires a missile that deals {offense:40%} {+50%} TOTAL damage.\n{corrupt:Corrupts all AtG Missile Mk. 1s}."
 	],
 	[
-		246,
+		247,
 		4,
 		"missinguid_plantTentacle",
 		"Tentabauble",
@@ -1407,7 +1407,7 @@
 		"{misc:Upon death}, this item will be {misc:consumed} and you will {defense:return to life} with {defense:3 seconds of invulnerability}, and all of your items that can be {misc:corrupted} will be.\n{corrupt:Corrupts all Dio's Best Friends}."
 	],
 	[
-		287,
+		288,
 		4,
 		"missinguid_corruptedScorpion",
 		"Newly Hatched Zoea",
@@ -1437,7 +1437,7 @@
 		"Increases {defense:maximum health} by {defense:50} {+50}, plus an additional {defense:5%} {+5%} of your {defense:max health}."
 	],
 	[
-		257,
+		258,
 		5,
 		"missinguid_ramen",
 		"Hearty Stew",
@@ -1446,7 +1446,7 @@
 		"Increases {defense:base health regeneration} by {defense:+2.5 hp/s} {+2.5 hp/s}. At full health, your regeneration is added to your {offense:base damage}."
 	],
 	[
-		280,
+		281,
 		5,
 		"missinguid_ultimateMeal",
 		"Ultimate Meal",
@@ -1455,7 +1455,7 @@
 		"At full health, all random effects are rolled {defense:+2} {+2} extra times for a better outcome."
 	],
 	[
-		295,
+		296,
 		5,
 		"missinguid_worms",
 		"Sautéed Worms",
@@ -1496,7 +1496,7 @@
 		"{misc:30% chance on hit} to gain {misc:2} {+2} {misc:gold}. {misc:Scales over time}.\nOn taking damage, {debuff:lose gold} equal to {debuff:100%} {+100%} of the {debuff:maximum health percentage you lost}."
 	],
 	[
-		103,
+		104,
 		6,
 		"missinguid_coolJacket",
 		"Light Flux Pauldron",
@@ -1505,7 +1505,7 @@
 		"Decrease {misc:skill cooldowns} by {misc:50%} {+50%}. Decrease {offense:attack speed} by {offense:50%} {+50%}."
 	],
 	[
-		104,
+		105,
 		6,
 		"missinguid_pauldron",
 		"Stone Flux Pauldron",
@@ -1514,7 +1514,7 @@
 		"Increase {defense:max health} by {defense:100%} {+100%}. Reduce {misc:movement speed} by {misc:50%} {+50%}."
 	],
 	[
-		147,
+		148,
 		6,
 		"missinguid_purity",
 		"Purity",
@@ -1524,7 +1524,7 @@
 		"Escape the moon on Monsoon difficulty."
 	],
 	[
-		148,
+		149,
 		6,
 		"LunarDagger",
 		"Shaped Glass",
@@ -1533,7 +1533,7 @@
 		"Increase base damage by {offense:100%} {+100%}.\n{defense:Reduce maximum health by 50%} {+50%}."
 	],
 	[
-		149,
+		150,
 		6,
 		"LunarPrimaryReplacement",
 		"Visions of Heresy",
@@ -1543,7 +1543,7 @@
 		"Kill 15 boss monsters in a single run."
 	],
 	[
-		150,
+		151,
 		6,
 		"missinguid_hookOfHeresy",
 		"Hooks of Heresy",
@@ -1553,7 +1553,7 @@
 		"Kill 15 boss monsters in a single run."
 	],
 	[
-		151,
+		152,
 		6,
 		"missinguid_essenceOfHeresy",
 		"Essence of Heresy",
@@ -1563,7 +1563,7 @@
 		"Kill 15 boss monsters in a single run."
 	],
 	[
-		152,
+		153,
 		6,
 		"missinguid_whiteBall",
 		"Egocentrism",
@@ -1572,7 +1572,7 @@
 		"Every {misc:3} {-50%} seconds, gain an {offense:orbiting bomb} that detonates on impact for {offense:360%} damage, up to a maximum of {misc:3} {+1} {misc:bombs}.\nEvery {misc:60} seconds, a random item is {misc:converted} into this item."
 	],
 	[
-		153,
+		154,
 		6,
 		"LunarTrinket",
 		"Beads of Fealty",
@@ -1582,7 +1582,7 @@
 		"Obliterate yourself at the Obelisk.."
 	],
 	[
-		154,
+		155,
 		6,
 		"LunarUtilityReplacement",
 		"Strides of Heresy",
@@ -1592,7 +1592,7 @@
 		"Kill 15 boss monsters in a single run."
 	],
 	[
-		170,
+		171,
 		6,
 		"missinguid_defiantGouge",
 		"Defiant Gouge",
@@ -1601,7 +1601,7 @@
 		"Using a Shrine summons {debuff:enemies} nearby. {misc:Scales over time}."
 	],
 	[
-		179,
+		180,
 		6,
 		"missinguid_longstandingSolitude",
 		"Longstanding Solitude",
@@ -1610,7 +1610,7 @@
 		"{misc:On level up} gain a free unlock for the next purchase {+1} but all gold is converted to experience.\nAnything that costs gold is {misc:increased by 50%} {+50%}."
 	],
 	[
-		213,
+		214,
 		6,
 		"missinguid_mercurialRachis",
 		"Mercurial Rachis",
@@ -1619,7 +1619,7 @@
 		"Creates a Ward of Power in a random location nearby that buffs both enemies and allies within {misc:16m} {+50%}, causing them to deal {offense:+50%} damage."
 	],
 	[
-		216,
+		217,
 		6,
 		"missinguid_domino",
 		"Eulogy Zero",
@@ -1628,7 +1628,7 @@
 		"Items have a {misc:5%} {+5%} chance to become a {misc:Lunar} item instead."
 	],
 	[
-		222,
+		223,
 		6,
 		"RepeatHeal",
 		"Corpsebloom",
@@ -1637,7 +1637,7 @@
 		"{defense:Heal +100%} {+100%} more.\n{defense:All healing is applied over time}.\nCan {defense:heal} for a {defense:maximum} of {defense:10%} {-50%} of your {defense:health per second}."
 	],
 	[
-		238,
+		239,
 		6,
 		"ShieldOnly",
 		"Transcendence",
@@ -1646,7 +1646,7 @@
 		"{defense:Convert} all but {defense:1 health} into {defense:regenerating shields}.\n{defense:Gain 50%} {+25%} {defense:maximum health}."
 	],
 	[
-		276,
+		277,
 		6,
 		"missinguid_weight",
 		"Neutronium Weight",
@@ -1845,7 +1845,7 @@
 		"Milky Chrysalis",
 		"utility,movespeed",
 		"larva",
-		"Sprout wings and {misc:fly for 15 seconds}.\nGain {misc:+20% movement speed} for the duration.\nCooldown: {misc:60s}"
+		"Sprout wings and {misc:fly for 15 seconds}. Gain {misc:+20% movement speed} and {misc:boost forwards when jumping} for the duration.\nCooldown: {misc:60s}"
 	],
 	[
 		39,
@@ -2014,7 +2014,7 @@
 		"Ritual Helmet",
 		"dlc4,Hallowed Concepts,cursed,offense,damage,sprint,mobility",
 		"sprintDamage",
-		"Sprinting grants a {misc:charge} for every {misc:10m} {-10%} traveled, up to a {misc:maximum of 10} charges. Once {misc:fully charged}, move {misc:10%} faster and sprinting grants an additional an additional {misc:5%} move speed per second, conjuring a {offense:phantasmal skull}. When the skull collides with an enemy, it consumes a charge and deals {offense:300%} {+100%} base damage, {offense:scaling with movement speed}."
+		"Sprinting grants a {misc:charge} for every {misc:10m} {-10%} traveled, up to a {misc:maximum of 10} charges. Once {misc:fully charged}, move {misc:10%} faster and sprinting grants an additional {misc:5%} move speed per second, conjuring a {offense:phantasmal skull}. When the skull collides with an enemy, it consumes a charge and deals {offense:300%} {+100%} base damage, {offense:scaling with movement speed}."
 	],
 	[
 		-1,
@@ -2059,7 +2059,7 @@
 		"Vile Censer",
 		"dlc4,Hallowed Concepts,cursed,offense,damage",
 		"vileCenser",
-		"Gain a {offense:10%} chance on hit to {offense:stun}. Hitting a {offense:stunned} target with a {misc:skill} releases tendrils of black smoke, dealing {offense:200%} {+100%} damage and {offense:chaining to all other enemies} within {misc:10m} {+5m}. This effect can repeat."
+		"Gain a {offense:10%} chance on hit to {offense:stun}. Hitting a {offense:stunned} target with a {misc:skill} releases tendrils of black smoke, dealing {offense:200%} {+100%} base damage and {offense:chaining to all other enemies} within {misc:14m} {+4m}. This effect can repeat."
 	],
 	[
 		"**** HEXES ****"
@@ -2098,7 +2098,7 @@
 		"Hex of Greed",
 		"dlc4,Hallowed Concepts,curse",
 		"shareItemsWithEnemies",
-		"Every {misc:15 seconds}, {debuff:share a copy} of {offense:1} {+1} random item from your inventory with {misc:3 enemies}."
+		"Every {misc:18 seconds}, {debuff:share a copy} of {offense:1} {+1} random item from your inventory with {misc:3 enemies}."
 	],
 	[
 		-1,
@@ -2107,7 +2107,7 @@
 		"Hex of Haunting",
 		"dlc4,Hallowed Concepts,curse",
 		"hexHaunting",
-		"Summons a {debuff:Poltergeist} every {misc:60} seconds {-25%} that haunts an {misc:interactable}. Haunted interactables float and get thrown towards you, dealing damage."
+		"Summons {misc:2} {+1} {debuff:Poltergeists} every {misc:30} seconds {-25%} that haunts an {misc:interactable}. Haunted interactables float and get thrown towards you, dealing damage."
 	],
 	[
 		-1,
@@ -2134,7 +2134,7 @@
 		"Hex of Mimicry",
 		"dlc4,Hallowed Concepts,curse",
 		"mimicry",
-		"Summons a {debuff:Mimic} every {misc:60} seconds {-10%}. The Mimic gains a {misc:0%} increase to {misc:ALL stats} {+10%}."
+		"Summons a {debuff:Mimic} every {misc:30} seconds {-10%}. The Mimic gains a {misc:0%} increase to {misc:ALL stats} {+10%}."
 	],
 	[
 		-1,
@@ -2263,7 +2263,7 @@
 		"Warp Gate",
 		"dlc4,Hallowed Concepts,ritual,n’tormat",
 		"pageWarpGate",
-		"Unlocks the ritual {misc:Warp Gate} within the N'tormat. Conjures a {misc:Warp Gate} that can be used to {offense:explosively teleport} to anywhere you can see. On arrival, spatial backlash damages enemies for {offense:150% to 15000%} and applies stacks of {misc:Frost} based on distance traveled. {misc:Limited to 4 uses per stage.}"
+		"Unlocks the ritual {misc:Warp Gate} within the N'tormat. Conjures a {misc:Warp Gate} that can be used to {offense:explosively teleport} to anywhere you can see. On arrival, spatial backlash damages enemies for {offense:150% to 15000%} based on distance traveled. Applies {misc:Freeze} to enemies you hit. {misc:Limited to 4 uses per stage.}"
 	],
 	[
 		"**** CURIOS ****"
