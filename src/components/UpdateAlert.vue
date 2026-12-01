@@ -42,14 +42,14 @@
 import { computed, ref } from 'vue';
 import SteamIcon from './SteamIcon.vue';
 
-const version = ref('1.5.0 (Hallowed Concepts DLC)');
-const date = ref('October 14, 2026');
-const updateLink = ref('https://steamcommunity.com/games/632360/announcements/detail/669505296465396193');
+const version = ref('1.5.1 (Hallowed Concepts DLC)');
+const date = ref('November 30, 2026');
+const updateLink = ref('https://store.steampowered.com/news/app/632360/view/680768104678034190');
 const newVersion = ref(version.value);
 const newUpdateLink = ref(updateLink.value);
 const updating = ref<string | false>('Currently updating for the latest DLC update.');
 
-// "1.5.0 (Hallowed Concepts DLC)" -> number "1.5.0" and name "Hallowed Concepts".
+// "1.5.1 (Hallowed Concepts DLC)" -> number "1.5.1" and name "Hallowed Concepts".
 const versionNumber = computed(() => version.value.split(' ')[0]);
 const versionName = computed(() => /\((.+?)(?: DLC)?\)/.exec(version.value)?.[1] ?? '');
 

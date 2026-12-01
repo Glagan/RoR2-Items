@@ -103,7 +103,7 @@ describe('Pre-Hallowed Concepts catalog', () => {
 
 		const byUid = new Map(legacyItems.map((entry) => [entry[2], entry]));
 		expect(byUid.get('RegeOnKill')?.slice(0, 4)).toEqual([91, Rarity.COMMON, 'RegeOnKill', 'Bison Steak']);
-		expect(byUid.get('LevelBonus')?.[0]).toBe(292); // The game now uses WardOnLevel for Warbanner.
+		expect(byUid.get('LevelBonus')?.[0]).toBe(293); // WardOnLevel in the 1.5.1 catalog.
 		expect(byUid.get('LunarPrimaryReplacement')?.[7]).toBe('Kill 15 boss monsters in a single run.');
 	});
 
@@ -115,6 +115,6 @@ describe('Pre-Hallowed Concepts catalog', () => {
 		page.querySelector<HTMLImageElement>('img[data-url="img/tonic.jpg"]')!.click();
 		page.querySelector<HTMLImageElement>('img[data-url="img/weirdOrb.jpg"]')!.click();
 
-		expect(writeText.mock.calls).toEqual([['give_equip 57'], ['give_item 149 1']]);
+		expect(writeText.mock.calls).toEqual([['give_equip 57'], ['give_item 150 1']]);
 	});
 });
