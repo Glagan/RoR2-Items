@@ -3,7 +3,7 @@
 		"incremental": true,
 		"target": "es2017",
 		"module": "esnext",
-		"moduleResolution": "node",
+		"moduleResolution": "bundler",
 		"strict": true,
 		"jsx": "preserve",
 		"sourceMap": true,
